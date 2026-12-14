@@ -156,7 +156,7 @@ ease;
     justify-content: center;
     flex-direction: column;
     color: #666;
-    border: 8px soid #f4f7f6;
+    border: 8px solid #f4f7f6;
     margin-bottom: 250px;
     /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);  */
 } 
@@ -309,3 +309,60 @@ footer h2 {
     color: #ffffff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+
+/* responsive nav bar */
+
+#menu-Btn {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    #menu-Btn {
+        display: block;
+    }
+    
+    .nav-bar {
+    flex-wrap: wrap;
+    }
+
+    #navLinks li {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    #navLinks a {
+    display: block;    /* makes the whole row tappable */
+    padding: 14px 0;
+}
+
+    #navLinks {
+    display: none;
+    
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px 0;
+  }
+
+    #navLinks.open {
+    display: flex;
+ }
+}
+
+
+
+
+.menu-Btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 25px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+
