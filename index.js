@@ -5,8 +5,9 @@ menuBtn.addEventListener('click', function(){
   navLinks.classList.toggle('open');
 
   if ( navLinks.classList.contains('open') ) {
-    menuBtn.textContent ='✕';
+    menuBtn.textContent = '✕';
   }else {
-    menuBtn.textContent ='☰'
+    menuBtn.textContent = '☰'
   } 
 });
+
