@@ -1,0 +1,81 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: changeBackground 5s infinite alternate-reverse ease-in-out;
+}
+
+@keyframes changeBackground {
+  0% {
+    background-color: red;
+  }
+
+  25% {
+    background-color: blue;
+  }
+
+  50% {
+    background-color: purple;
+  }
+
+  75% {
+    background-color: green;
+  }
+
+  100% {
+    background-color: orange;
+  }
+}
+
+
+
+.container {
+  width: 40%;
+  height: 250px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  box-shadow: 0 0 3px;
+}
+
+#timer {
+  width: 100%;
+  font-size: 72px;
+  text-align: center;
+  margin: 0px auto;
+  padding: 35px;
+
+}
+
+.button {
+  text-align: center;
+}
+
+button {
+  margin: 0 10px;
+  border: none;
+}
+
+button i {
+  font-size: 2rem;
+  padding: 10px;
+  color: #fff;
+  width: 50px;
+}
+
+#play {
+  background-color: green;
+}
+
+#pause {
+  background-color: orange;
+}
+
+#reset {
+  background-color: red;
+}
+
